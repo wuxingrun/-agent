@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langgraph
+chromadb
+pandas
+pypdf
+dashscope
+pyyaml
+beautifulsoup4
+requests
+python-dotenv

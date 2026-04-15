@@ -1,0 +1,32 @@
+2026-02-18 10:53:05,863 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-18 10:53:05,863 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 生成报告
+2026-02-18 10:53:08,677 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-02-18 10:53:08,677 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-18 10:53:08,678 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-02-18 10:53:08,679 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-18 10:53:08,679 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1003
+2026-02-18 10:53:12,090 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-02-18 10:53:12,090 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-18 10:53:12,090 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-02-18 10:53:12,091 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-02-18 10:53:12,091 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-01
+2026-02-18 10:53:16,075 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-02-18 10:53:16,076 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-18 10:53:16,076 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-02-18 10:53:16,077 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-02-18 10:53:16,077 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-02-18 10:53:19,370 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-02-18 10:53:19,370 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1003', 'month': '2025-01'}
+2026-02-18 10:53:19,375 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-02-18 10:53:19,376 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-02-18 10:53:19,376 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "90㎡ | 1狗 | 短毛地毯", "效率": "毛发清理:92%\\n地毯增压使用:15次/月", "耗材": "胶刷更换:剩余25天\\n尘盒容量:每日清理", "对比": "毛发处理效率前15%"}
+2026-02-18 10:53:21,731 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-18 10:53:21,731 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '宠物家庭扫地机器人保养建议'}
+2026-02-18 10:53:26,906 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-18 10:53:26,906 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-02-18 10:53:26,907 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 定期清理滚刷和边刷，防止宠物毛发缠绕；及时清空尘盒并清洗滤网，避免异味和堵塞；检查传感器是否被毛发覆盖，确保正常工作；建议每周至少维护一次，以维持吸力和延长使用寿命。
+2026-02-18 10:53:29,453 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-18 10:53:29,453 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '地毯清洁模式使用建议'}
+2026-02-18 10:53:33,494 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-18 10:53:33,495 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-02-18 10:53:33,495 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 地毯清洁模式建议在地毯区域使用，可有效提升清洁效果；使用时应确保设备电量充足，并根据地毯脏污程度选择合适档位。
